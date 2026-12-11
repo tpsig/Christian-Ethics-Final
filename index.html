@@ -23,13 +23,13 @@
         <p class="section-label">A CHRISTIAN ETHICS RESEARCH EXPLANATION</p>
         <h1 id="page-title">Let’s go to Bonclarken.</h1>
         <p class="intro">A day away for Mountain Home Church’s youth—and a Christian Ethics research project about one decision connected to the retreat.</p>
-        <a class="down-link" href="#about">About the retreat <span aria-hidden="true">↓</span></a>
+        <a class="down-link" href="#research">The research <span aria-hidden="true">↓</span></a>
       </section>
 
       <div class="article-layout">
         <aside class="section-index" aria-label="Article sections">
           <p>In this brief</p>
-          <a href="#about">01 <span>Retreat</span></a>
+          <a href="#research">01 <span>Introduction</span></a>
           <a href="#dilemma">02 <span>Dilemma</span></a>
           <a href="#model">03 <span>Ethical model</span></a>
           <a href="#response">04 <span>Response</span></a>
@@ -38,21 +38,12 @@
         </aside>
 
         <div class="article">
-          <div class="intro-grid">
-      <section class="content-section" id="about" aria-labelledby="about-title">
-        <p class="section-label">ABOUT THE RETREAT</p>
-        <h2 id="about-title">A day set apart for youth.</h2>
-        <p>Youth Retreat Day is a gathering for young people from Mountain Home Church at Bonclarken in the mountains of North Carolina. A retreat offers time away from the usual routine to spend time together, reflect on faith, and grow in community.</p>
-        <p>This page introduces the retreat and explains the ethical research behind one decision connected to it. The research focuses on whether sport fishing belongs at a church youth retreat.</p>
-      </section>
-
-      <section class="content-section" id="research" aria-labelledby="research-title">
-        <p class="section-label">THE RESEARCH</p>
+      <section class="content-section introduction-section" id="research" aria-labelledby="research-title">
+        <p class="section-label">INTRODUCTION</p>
         <h2 id="research-title">What should guide a Christian decision?</h2>
         <p>Christians seek to obey Scripture and live a life transformed by the Holy Spirit. Yet Scripture is not a rulebook that names the answer to every modern situation, and discernment can be difficult. This project explores how Christians can bring Scripture, key doctrines, and ethical reasoning together when making a difficult choice.</p>
         <p>The central question is about human responsibility toward animals: Were animals created to live under humanity’s dominion, and what responsibilities come with that dominion? Should Christians be held to a higher standard in how they treat animals?</p>
       </section>
-      </div>
 
       <section class="content-section" id="dilemma" aria-labelledby="dilemma-title">
         <p class="section-label">THE ETHICAL DILEMMA</p>
@@ -132,7 +123,7 @@
 
     <footer>
       <span>Mountain Home Church · Youth Retreat Day</span>
-      <a href="#about">Back to top ↑</a>
+      <a href="#research">Back to introduction ↑</a>
     </footer>
     <script>
       const sectionLinks = Array.from(document.querySelectorAll('.section-index a'));
@@ -171,12 +162,8 @@
         });
 
         const lastSection = sections[sections.length - 1];
-        const lastSectionBounds = lastSection.getBoundingClientRect();
         const atPageEnd = window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2;
-        if (
-          atPageEnd ||
-          (lastSectionBounds.top <= window.innerHeight * 0.65 && lastSectionBounds.bottom > 0)
-        ) {
+        if (atPageEnd) {
           current = lastSection;
         }
 

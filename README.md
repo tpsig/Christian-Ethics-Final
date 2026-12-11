@@ -14,7 +14,7 @@ Then visit <http://localhost:8000>.
 
 ## Customize
 
-Review the retreat description and argument in `index.html` for accuracy and your preferred wording. The supplied proposal did not include its footnotes or bibliography, so add the full citations for its theological and ethical sources before submitting. The top navigation jumps to The Retreat, Research, Dilemma, Ethical Model, and Response.
+Review the research and argument in `index.html` for accuracy and your preferred wording. Check the citations and bibliography before submitting. The top navigation jumps to Introduction, Dilemma, Ethical Model, Response, Conclusion, and Bibliography.
 
 ## Publish with GitHub Pages
 
